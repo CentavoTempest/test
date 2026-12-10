@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 0,
+    "width": 576,
+    "height": 768,
+    "isRotated": false,
+    "originalWidth": 576,
+    "originalHeight": 768
+  },
+  "imagePath": "image-targets/Mural 01_luminance.png",
+  "metadata": null,
+  "name": "Mural 01",
+  "resources": {
+    "originalImage": "Mural 01_original.png",
+    "croppedImage": "Mural 01_cropped.png",
+    "thumbnailImage": "Mural 01_thumbnail.png",
+    "luminanceImage": "Mural 01_luminance.png"
+  },
+  "created": 1796933562372,
+  "updated": 1796933562372
+}
