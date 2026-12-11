@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 205,
+    "width": 1230,
+    "height": 1640,
+    "isRotated": false,
+    "originalWidth": 1640,
+    "originalHeight": 1640
+  },
+  "imagePath": "image-targets/Placa-02_luminance.png",
+  "metadata": null,
+  "name": "Placa-02",
+  "resources": {
+    "originalImage": "Placa-02_original.png",
+    "croppedImage": "Placa-02_cropped.png",
+    "thumbnailImage": "Placa-02_thumbnail.png",
+    "luminanceImage": "Placa-02_luminance.png"
+  },
+  "created": 1796960456086,
+  "updated": 1796960456086
+}
